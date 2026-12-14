@@ -1,6 +1,0 @@
--xc
--std=c23
--Wall
--Wextra
--Iinclude
--Isrc
